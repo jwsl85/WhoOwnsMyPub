@@ -1,0 +1,3823 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "All Bar One",
+        "add": "All Bar One, 34 Shad Thames, London",
+        "postcode": "SE1 2YG",
+        "owner": "Mitchells & Butlers",
+        "status": "open",
+        "lat": 51.503198,
+        "long": -0.072694,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.072694,
+          51.503198
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Amazing Grace",
+        "add": "St Thomas's Church, 9a St Thomas Street, London",
+        "postcode": "SE1 9RY",
+        "owner": "Amazing Grace St Thomas Limited",
+        "status": "open",
+        "lat": 51.505012,
+        "long": -0.08843,
+        "city": "Southwark",
+        "notes": "",
+        "website": "https://amazinggraceldn.com/",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.08843,
+          51.505012
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Anchor Tap",
+        "add": "20a Horselydown Lane, London",
+        "postcode": "SE1 2LN",
+        "owner": "Samuel Smith",
+        "status": "open",
+        "lat": 51.503338,
+        "long": -0.076262,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.076262,
+          51.503338
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ancient Foresters",
+        "add": "282 Southwark Park Road, London",
+        "postcode": "SE16 2HB",
+        "owner": "Stonegate",
+        "status": "open",
+        "lat": 51.492009,
+        "long": -0.060547,
+        "city": "Southwark",
+        "notes": "",
+        "website": "https://camra.org.uk/pubs/ancient-foresters-bermondsey-east-158596",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.060547,
+          51.492009
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Asylum Tavern",
+        "add": "40-42 Asylum Road, London",
+        "postcode": "SE15 2RL",
+        "owner": "Admiral Taverns",
+        "status": "open",
+        "lat": 51.477996,
+        "long": -0.059298,
+        "city": "Southwark",
+        "notes": "",
+        "website": "https://www.admiraltaverns.co.uk/pubs/asylum-tavern/",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.059298,
+          51.477996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Barrow Boy & Banker",
+        "add": "8 Borough High Street, London",
+        "postcode": "SE1 9QQ",
+        "owner": "Fuller Smith & Turner",
+        "status": "open",
+        "lat": 51.506383,
+        "long": -0.088713,
+        "city": "Southwark",
+        "notes": "",
+        "website": "https://www.barrowboy-and-banker.co.uk/",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.088713,
+          51.506383
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Brick Brewery Taproom",
+        "add": "Railway Arch 209, Blenheim Grove, London",
+        "postcode": "SE15 4QL",
+        "owner": "Breal Group (PE firm)",
+        "status": "open",
+        "lat": 51.469437,
+        "long": -0.070302,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.070302,
+          51.469437
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bunch of Grapes",
+        "add": "2 St Thomas Street, London",
+        "postcode": "SE1 9RS",
+        "owner": "Young's",
+        "status": "open",
+        "lat": 51.504652,
+        "long": -0.089002,
+        "city": "Southwark",
+        "notes": "",
+        "website": "https://www.bunchofgrapesborough.co.uk/",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.089002,
+          51.504652
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Canterbury Arms",
+        "add": "2-4 Maddock Way, London",
+        "postcode": "SE17 3NH",
+        "owner": "Southwark Council",
+        "status": "closed",
+        "lat": 51.48273,
+        "long": -0.102967,
+        "city": "Southwark",
+        "notes": "Temporarily closed. Freehold: Southwark Council",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.102967,
+          51.48273
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Castle",
+        "add": "280 Crystal Palace Road, London",
+        "postcode": "SE22 9JJ",
+        "owner": "Town Centre Inns",
+        "status": "open",
+        "lat": 51.4513,
+        "long": -0.074233,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.074233,
+          51.4513
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "China Hall",
+        "add": "141 Lower Road, London",
+        "postcode": "SE16 2XL",
+        "owner": "Hamna Wakaf (Aziz family)",
+        "status": "closed",
+        "lat": 51.494224,
+        "long": -0.048813,
+        "city": "Southwark",
+        "notes": "Temporarily closed",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.048813,
+          51.494224
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hennessy's",
+        "add": "225 Camberwell New Road, London",
+        "postcode": "SE5 0TH",
+        "owner": "Independent (unconfirmed)",
+        "status": "open",
+        "lat": 51.477359,
+        "long": -0.100597,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.100597,
+          51.477359
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Colab Tavern",
+        "add": "16 Harper Road, London",
+        "postcode": "SE1 6AD",
+        "owner": "COLAB Theatre",
+        "status": "open",
+        "lat": 51.496476,
+        "long": -0.093839,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.093839,
+          51.496476
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Craft Beer Junction",
+        "add": "Railway Arch 86, Enid Street, London",
+        "postcode": "SE16 3RA",
+        "owner": "Marcin Clos",
+        "status": "open",
+        "lat": 51.49772,
+        "long": -0.072527,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.072527,
+          51.49772
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Doggetts Coat & Badge",
+        "add": "Doggetts Coat And Badge Black, Blackfriars Road, London",
+        "postcode": "SE1 9UD",
+        "owner": "Mitchells & Butlers",
+        "status": "open",
+        "lat": 51.508461,
+        "long": -0.104866,
+        "city": "Southwark",
+        "notes": "Nicholson's",
+        "website": "https://www.nicholsonspubs.co.uk/restaurants/london/doggettscoatandbadgesouthbanklondon#/",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.104866,
+          51.508461
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dover Castle",
+        "add": "6A Great Dover Street, London",
+        "postcode": "SE1 4XW",
+        "owner": "Individual freeholder",
+        "status": "open",
+        "lat": 51.500734,
+        "long": -0.093027,
+        "city": "Southwark",
+        "notes": "",
+        "website": "https://camra.org.uk/pubs/dover-castle-london-158409",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.093027,
+          51.500734
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Duke of Sussex",
+        "add": "77 Friary Road, London",
+        "postcode": "SE15 1QS",
+        "owner": "Heineken",
+        "status": "open",
+        "lat": 51.479292,
+        "long": -0.065364,
+        "city": "Southwark",
+        "notes": "Operated by Pubit Ltd",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.065364,
+          51.479292
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dulwich Hamlet FC Clubhouse",
+        "add": "Dulwich Hamlet Football Club, Dog Kennel Hill, London",
+        "postcode": "SE22 8BD",
+        "owner": "Greendale Property Company Limited",
+        "status": "open",
+        "lat": 51.461904,
+        "long": -0.083705,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.083705,
+          51.461904
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "East Dulwich Tavern",
+        "add": "1 Lordship Lane, London",
+        "postcode": "SE22 8EW",
+        "owner": "Urban Pubs and Bars",
+        "status": "open",
+        "lat": 51.459855,
+        "long": -0.074967,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.074967,
+          51.459855
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Farriers Arms",
+        "add": "214 Lower Road, London",
+        "postcode": "SE8 5DJ",
+        "owner": "Town Centre Inns",
+        "status": "open",
+        "lat": 51.490765,
+        "long": -0.043602,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.043602,
+          51.490765
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Flowers of the Forest",
+        "add": "14 Westminster Bridge Road, London",
+        "postcode": "SE1 7QX",
+        "owner": "Stonegate",
+        "status": "open",
+        "lat": 51.498804,
+        "long": -0.106564,
+        "city": "Southwark",
+        "notes": "",
+        "website": "https://flowersoftheforest.co.uk/",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.106564,
+          51.498804
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Founders Arms",
+        "add": "52 Hopton Street, London",
+        "postcode": "SE1 9JH",
+        "owner": "Young's",
+        "status": "open",
+        "lat": 51.508198,
+        "long": -0.101895,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.101895,
+          51.508198
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "George Canning",
+        "add": "The George Canning, 123 Grove Lane, London",
+        "postcode": "SE5 8BG",
+        "owner": "Stonegate",
+        "status": "open",
+        "lat": 51.468095,
+        "long": -0.086086,
+        "city": "Southwark",
+        "notes": "Craft Union Pub Company",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.086086,
+          51.468095
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Great Guns Social",
+        "add": "Goldsmiths Arms, 96 Southwark Bridge Road, London",
+        "postcode": "SE1 0EF",
+        "owner": "Individual (Laura Gregory)",
+        "status": "open",
+        "lat": 51.501915,
+        "long": -0.098165,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.098165,
+          51.501915
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hermits Cave",
+        "add": "28 Camberwell Church Street, London",
+        "postcode": "SE5 8QU",
+        "owner": "Stonegate",
+        "status": "open",
+        "lat": 51.47381,
+        "long": -0.091357,
+        "city": "Southwark",
+        "notes": "Freehold: Frankel Property Holding (11) Ltd, let to EI Group Limited with a guarantee from Stonegate Pub Company",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.091357,
+          51.47381
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Huntsman & Hound",
+        "add": "70 Elsted Street, London",
+        "postcode": "SE17 1QG",
+        "owner": "United St Saviour's Charity",
+        "status": "open",
+        "lat": 51.490257,
+        "long": -0.086363,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.086363,
+          51.490257
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "John the Unicorn",
+        "add": "157-159 Rye Lane, London",
+        "postcode": "SE15 4TL",
+        "owner": "Gosnells Beverages Limited",
+        "status": "open",
+        "lat": 51.468603,
+        "long": -0.067241,
+        "city": "Southwark",
+        "notes": "Freehold: Portobello Starboard Ltd",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.067241,
+          51.468603
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Jumbi",
+        "add": "Unit 4 1, 133 Copeland Road, London",
+        "postcode": "SE15 3SN",
+        "owner": "Bradley Zero Phillip and Nathanael Williams",
+        "status": "open",
+        "lat": 51.470008,
+        "long": -0.065739,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.065739,
+          51.470008
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kings Arms",
+        "add": "Kings Arms, 251 Tooley Street, London",
+        "postcode": "SE1 2JX",
+        "owner": "Independent",
+        "status": "open",
+        "lat": 51.501579,
+        "long": -0.075918,
+        "city": "Southwark",
+        "notes": "Family run, managed by Tamra Gray",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.075918,
+          51.501579
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "London Cider House",
+        "add": "Unit 50 Jubilee Place Borough Market, 8 Southwark Street, London",
+        "postcode": "SE1 9AG",
+        "owner": "The London Cider House LLP",
+        "status": "open",
+        "lat": 51.50609,
+        "long": -0.090927,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.090927,
+          51.50609
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lord Clyde",
+        "add": "Lord Clyde, 27 Clennam Street, London",
+        "postcode": "SE1 1ER",
+        "owner": "Stonegate",
+        "status": "open",
+        "lat": 51.502863,
+        "long": -0.095595,
+        "city": "Southwark",
+        "notes": "Operated by Pubsmiths",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.095595,
+          51.502863
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lord Palmerston",
+        "add": "Lord Palmerston, 91 Lordship Lane, London",
+        "postcode": "SE22 8EP",
+        "owner": "Stonegate",
+        "status": "open",
+        "lat": 51.457992,
+        "long": -0.074849,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.074849,
+          51.457992
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Malt",
+        "add": "Arch 46 Ropewalk, Maltby Street, London",
+        "postcode": "SE1 3PA",
+        "owner": "Malt Bermondsey Ltd (Ian Banfield)",
+        "status": "open",
+        "lat": 51.498159,
+        "long": -0.075782,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.075782,
+          51.498159
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Man of Kent",
+        "add": "2 Nunhead Green, London",
+        "postcode": "SE15 3QF",
+        "owner": "Michael Moynihan and Matthew Moynihan (Man of Kent Peckham Ltd); Sandra Coyne and Thomas Vincent Coyne (Man of Kent Holdings Limited)",
+        "status": "open",
+        "lat": 51.465307,
+        "long": -0.058224,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.058224,
+          51.465307
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mc & Sons",
+        "add": "The Charles Dickens, 160 Union Street, London",
+        "postcode": "SE1 0LH",
+        "owner": "McElhinney family (Jack, John, Ryan, and Joanne McElhinney) through their company Windmill Taverns Group",
+        "status": "open",
+        "lat": 51.503884,
+        "long": -0.100388,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.100388,
+          51.503884
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Moby Dick",
+        "add": "The Moby Dick, 6 Russell Place, London",
+        "postcode": "SE16 7PL",
+        "owner": "Fuller Smith & Turner",
+        "status": "open",
+        "lat": 51.495456,
+        "long": -0.039602,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.039602,
+          51.495456
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Nags Head",
+        "add": "242 Camberwell Road, London",
+        "postcode": "SE5 0DP",
+        "owner": "London & Liberty Ltd",
+        "status": "open",
+        "lat": 51.47679,
+        "long": -0.094343,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.094343,
+          51.47679
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Number 1 Bar",
+        "add": "1 Duke Street Hill, London",
+        "postcode": "SE1 2SW",
+        "owner": "Number 1 Bar Limited",
+        "status": "open",
+        "lat": 51.505931,
+        "long": -0.087493,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.087493,
+          51.505931
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Old Dispensary",
+        "add": "325 Camberwell New Road, London",
+        "postcode": "SE5 0TF",
+        "owner": "Heineken",
+        "status": "open",
+        "lat": 51.475479,
+        "long": -0.096125,
+        "city": "Southwark",
+        "notes": "Star Pubs & Bars",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.096125,
+          51.475479
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Old Kings Head",
+        "add": "45 Borough High Street, London",
+        "postcode": "SE1 1NA",
+        "owner": "Wellesley Capital Investment Ltd (Reuben brothers)",
+        "status": "open",
+        "lat": 51.504582,
+        "long": -0.089668,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.089668,
+          51.504582
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Old Nuns Head",
+        "add": "The Old Nuns Head, 15 Nunhead Green, London",
+        "postcode": "SE15 3QQ",
+        "owner": "Laine Pub Company",
+        "status": "open",
+        "lat": 51.465286,
+        "long": -0.05965,
+        "city": "Southwark",
+        "notes": "Part of Patron Capital",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.05965,
+          51.465286
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Old Salt Quay",
+        "add": "163 Rotherhithe Street, London",
+        "postcode": "SE16 5QU",
+        "owner": "Greene King",
+        "status": "open",
+        "lat": 51.504237,
+        "long": -0.048529,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.048529,
+          51.504237
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Old Thameside Inn",
+        "add": "Old Thameside Inn Pickfords Wharf, Clink Street, London",
+        "postcode": "SE1 9DG",
+        "owner": "Mitchells & Butlers",
+        "status": "open",
+        "lat": 51.507004,
+        "long": -0.090883,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.090883,
+          51.507004
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Orbit Beers Ltd - Taproom",
+        "add": "Railway Arch 233, Empress Street, London",
+        "postcode": "SE17 3HJ",
+        "owner": "Orbit brewing (Robert Campbell Middleton)",
+        "status": "open",
+        "lat": 51.48477,
+        "long": -0.095614,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.095614,
+          51.48477
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Orbit Brewing Ltd - Brewery",
+        "add": "Railway Arches 225 To 228, Fielding Street, London",
+        "postcode": "SE17 3HD",
+        "owner": "Orbit brewing (Robert Campbell Middleton)",
+        "status": "open",
+        "lat": 51.485425,
+        "long": -0.095048,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.095048,
+          51.485425
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Peckham Liberal Club",
+        "add": "24 Elm Grove, London",
+        "postcode": "SE15 5DE",
+        "owner": "Member-Owned Co-operative",
+        "status": "open",
+        "lat": 51.470788,
+        "long": -0.071008,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.071008,
+          51.470788
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Phoenix",
+        "add": "PHOENIX, Windsor Walk, Denmark Hill",
+        "postcode": "SE5 8BB",
+        "owner": "Mitchells & Butlers",
+        "status": "open",
+        "lat": 51.468893,
+        "long": -0.088754,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.088754,
+          51.468893
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pommeler's Rest",
+        "add": "196-198 Tower Bridge Road, London",
+        "postcode": "SE1 2UN",
+        "owner": "JD Wetherspoon",
+        "status": "open",
+        "lat": 51.502425,
+        "long": -0.077092,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.077092,
+          51.502425
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dutch Taproom - It Ain't Much, If It Ain't Dutch",
+        "add": "Railway Arch 67 To 68, Enid Street, London",
+        "postcode": "SE16 3RA",
+        "owner": "PR Dutch Drinks Ltd",
+        "status": "open",
+        "lat": 51.498012,
+        "long": -0.073071,
+        "city": "Southwark",
+        "notes": "",
+        "website": "https://camra.org.uk/pubs/it-aint-much-if-it-aint-dutch-bermondsey-east-197501",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.073071,
+          51.498012
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Prince Albert",
+        "add": "Prince Albert, 111 Bellenden Road, London",
+        "postcode": "SE15 4QY",
+        "owner": "Town Centre Inns",
+        "status": "open",
+        "lat": 51.468263,
+        "long": -0.072228,
+        "city": "Southwark",
+        "notes": "Kenneth Roy Ryan",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.072228,
+          51.468263
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Prince of Peckham",
+        "add": "Prince Of Peckham, 1 Clayton Road, London",
+        "postcode": "SE15 5JA",
+        "owner": "Heineken",
+        "status": "open",
+        "lat": 51.473581,
+        "long": -0.065308,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.065308,
+          51.473581
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Prince of Wales",
+        "add": "51 St Georges Road, London",
+        "postcode": "SE1 6ER",
+        "owner": "POW BAR & RESTAURANT LTD",
+        "status": "open",
+        "lat": 51.49586,
+        "long": -0.104698,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.104698,
+          51.49586
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pyrotechnist Arms",
+        "add": "39 Nunhead Green, London",
+        "postcode": "SE15 3QF",
+        "owner": "Stonegate",
+        "status": "open",
+        "lat": 51.465307,
+        "long": -0.058224,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.058224,
+          51.465307
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Queen Elizabeth",
+        "add": "42 Merrow Street, London",
+        "postcode": "SE17 2NH",
+        "owner": "Independent",
+        "status": "open",
+        "lat": 51.485893,
+        "long": -0.092278,
+        "city": "Southwark",
+        "notes": "",
+        "website": "https://queenelizabethpub.co.uk/",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.092278,
+          51.485893
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Queen Victoria",
+        "add": "148 Southwark Park Road, London",
+        "postcode": "SE16 3RP",
+        "owner": "Stonegate",
+        "status": "open",
+        "lat": 51.492343,
+        "long": -0.067707,
+        "city": "Southwark",
+        "notes": "Craft Union Pub Company",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.067707,
+          51.492343
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Red Lion",
+        "add": "407 Walworth Road",
+        "postcode": "SE17 2AW",
+        "owner": "Cityglen Pub Co",
+        "status": "open",
+        "lat": 51.484967,
+        "long": -0.093397,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.093397,
+          51.484967
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Redwood Sports Pub & Kitchen",
+        "add": "Unit 272 London Bridge Station, London Bridge Street, London",
+        "postcode": "SE1 9GP",
+        "owner": "ETM Group",
+        "status": "open",
+        "lat": 51.504618,
+        "long": -0.085867,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.085867,
+          51.504618
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Rising Sun",
+        "add": "98 Harper Road, London",
+        "postcode": "SE1 6AQ",
+        "owner": "Independent",
+        "status": "open",
+        "lat": 51.494514,
+        "long": -0.093186,
+        "city": "Southwark",
+        "notes": "Simon Burke and Piers Greenlees",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.093186,
+          51.494514
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Rockingham Arms",
+        "add": "Wetherspoons Metro Central He, 119 Newington Causeway, London",
+        "postcode": "SE1 6DQ",
+        "owner": "JD Wetherspoon",
+        "status": "open",
+        "lat": 51.495901,
+        "long": -0.09889,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.09889,
+          51.495901
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Rose & Crown",
+        "add": "Rose And Crown, 65-67 Union Street, London",
+        "postcode": "SE1 1SG",
+        "owner": "Stonegate",
+        "status": "open",
+        "lat": 51.503851,
+        "long": -0.095044,
+        "city": "Southwark",
+        "notes": "Freehold: Burbage Capital Limited",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.095044,
+          51.503851
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Royal Oak",
+        "add": "Royal Oak, 44 Tabard Street, London",
+        "postcode": "SE1 4JU",
+        "owner": "Harvey's Brewery",
+        "status": "open",
+        "lat": 51.500126,
+        "long": -0.091545,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.091545,
+          51.500126
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ship",
+        "add": "68 Borough Road, London",
+        "postcode": "SE1 1DX",
+        "owner": "True Pub Co",
+        "status": "open",
+        "lat": 51.499511,
+        "long": -0.096896,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.096896,
+          51.499511
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ship & Whale Public House",
+        "add": "2 Gulliver Street, London",
+        "postcode": "SE16 7LT",
+        "owner": "Shepherd Neame",
+        "status": "open",
+        "lat": 51.496891,
+        "long": -0.035084,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.035084,
+          51.496891
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shipwright's Arms",
+        "add": "88 Tooley Street, London",
+        "postcode": "SE1 2TF",
+        "owner": "Fuller Smith & Turner",
+        "status": "open",
+        "lat": 51.504565,
+        "long": -0.083645,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.083645,
+          51.504565
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Simon the Tanner",
+        "add": "231 Long Lane, London",
+        "postcode": "SE1 4PR",
+        "owner": "Disappearing Dining Club",
+        "status": "open",
+        "lat": 51.498367,
+        "long": -0.082983,
+        "city": "Southwark",
+        "notes": "Freehold: United St Saviour's Charity",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.082983,
+          51.498367
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "St Christopher's Inn",
+        "add": "121 Borough High Street, London",
+        "postcode": "SE1 1NP",
+        "owner": "St. Christophers (Amsterdam) B.V.",
+        "status": "open",
+        "lat": 51.5036,
+        "long": -0.091193,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.091193,
+          51.5036
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dorothy's",
+        "add": "14 Coleman Road, London",
+        "postcode": "SE5 7TG",
+        "owner": "DOTS PH&B Ltd",
+        "status": "open",
+        "lat": 51.479346,
+        "long": -0.083464,
+        "city": "Southwark",
+        "notes": "Freehold: Individual",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.083464,
+          51.479346
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "St James of Bermondsey",
+        "add": "St James Tavern, 72 St Jamess Road, London",
+        "postcode": "SE16 4QZ",
+        "owner": "Stonegate",
+        "status": "open",
+        "lat": 51.495446,
+        "long": -0.066039,
+        "city": "Southwark",
+        "notes": "Freehold: Frankel Property",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.066039,
+          51.495446
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Stanley Arms",
+        "add": "418 Southwark Park Road, London",
+        "postcode": "SE16 2ET",
+        "owner": "R&T Holdings (Stanley ARMS) Ltd",
+        "status": "open",
+        "lat": 51.494803,
+        "long": -0.058195,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.058195,
+          51.494803
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Stansfeld Oxford & Bermondsey Club",
+        "add": "3 Webb Street, London",
+        "postcode": "SE1 4RP",
+        "owner": "Stansfeld Oxford and Bermondsey Club (The OBC) charity",
+        "status": "open",
+        "lat": 51.495583,
+        "long": -0.082148,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.082148,
+          51.495583
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Stormbird",
+        "add": "25 Camberwell Church Street, London",
+        "postcode": "SE5 8TR",
+        "owner": "Stormbird Ltd (Gannon family)",
+        "status": "open",
+        "lat": 51.47406,
+        "long": -0.089604,
+        "city": "Southwark",
+        "notes": "Freehold: Individual",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.089604,
+          51.47406
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Surdoc Social Club Ltd",
+        "add": "16-19 Cope Street, London",
+        "postcode": "SE16 2UJ",
+        "owner": "Surdoc Social Club Limited",
+        "status": "open",
+        "lat": 51.492491,
+        "long": -0.046769,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.046769,
+          51.492491
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Surrey Docks",
+        "add": "185 Lower Road, London",
+        "postcode": "SE16 2LW",
+        "owner": "JD Wetherspoon",
+        "status": "open",
+        "lat": 51.49258,
+        "long": -0.045641,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.045641,
+          51.49258
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Actress",
+        "add": "90 Crystal Palace Road, London",
+        "postcode": "SE22 9EY",
+        "owner": "Greene King",
+        "status": "open",
+        "lat": 51.458124,
+        "long": -0.071412,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.071412,
+          51.458124
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Albert Arms",
+        "add": "The Albert Arms, 1 Gladstone Street, London",
+        "postcode": "SE1 6EY",
+        "owner": "Brakspear",
+        "status": "open",
+        "lat": 51.497454,
+        "long": -0.104848,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.104848,
+          51.497454
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Alexander Hay",
+        "add": "Unit 22 Hays Galleria, Tooley Street, London",
+        "postcode": "SE1 2HD",
+        "owner": "Stonegate",
+        "status": "open",
+        "lat": 51.505903,
+        "long": -0.083546,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.083546,
+          51.505903
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Anchor Bankside",
+        "add": "34 Park Street, London",
+        "postcode": "SE1 9EF",
+        "owner": "Greene King",
+        "status": "open",
+        "lat": 51.507009,
+        "long": -0.092952,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.092952,
+          51.507009
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Angel at Rotherhithe",
+        "add": "101 Bermondsey Wall East, London",
+        "postcode": "SE16 4NB",
+        "owner": "Samuel Smith",
+        "status": "open",
+        "lat": 51.500689,
+        "long": -0.059054,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.059054,
+          51.500689
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Barrel Project T/A London Beer Company",
+        "add": "80 Druid Street, London",
+        "postcode": "SE1 2HQ",
+        "owner": "The London Beer Factory Ltd",
+        "status": "open",
+        "lat": 51.499782,
+        "long": -0.075422,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.075422,
+          51.499782
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Bear",
+        "add": "296a Camberwell New Road, London",
+        "postcode": "SE5 0RP",
+        "owner": "Wellington Pub Co",
+        "status": "open",
+        "lat": 51.474919,
+        "long": -0.095952,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.095952,
+          51.474919
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Beer Rebellion",
+        "add": "129 Queens Road, London",
+        "postcode": "SE15 2NB",
+        "owner": "Beer Rebellion Ltd",
+        "status": "open",
+        "lat": 51.47509,
+        "long": -0.058716,
+        "city": "Southwark",
+        "notes": "Freehold: Unknown",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.058716,
+          51.47509
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Bishop",
+        "add": "25-27 Lordship Lane, London",
+        "postcode": "SE22 8EW",
+        "owner": "Greene King",
+        "status": "open",
+        "lat": 51.459738,
+        "long": -0.074933,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.074933,
+          51.459738
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Blue Anchor",
+        "add": "251 Southwark Park Road, London",
+        "postcode": "SE16 3TS",
+        "owner": "Stonegate",
+        "status": "open",
+        "lat": 51.492574,
+        "long": -0.063173,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.063173,
+          51.492574
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Boot & Flogger",
+        "add": "10-20 Redcross Way, London",
+        "postcode": "SE1 1TA",
+        "owner": "Davy's",
+        "status": "open",
+        "lat": 51.504188,
+        "long": -0.093647,
+        "city": "Southwark",
+        "notes": "Freehold: Mullins & Westley Limited",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.093647,
+          51.504188
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Bridge Tap",
+        "add": "32-34 Borough High Street, London",
+        "postcode": "SE1 1XU",
+        "owner": "Stonegate",
+        "status": "open",
+        "lat": 51.5045,
+        "long": -0.090737,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.090737,
+          51.5045
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Bridge Theatre",
+        "add": "3 Potters Fields Park, Potters Fields, London",
+        "postcode": "SE1 2SG",
+        "owner": "Trafalgar Entertainment",
+        "status": "open",
+        "lat": 51.503447,
+        "long": -0.07866,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.07866,
+          51.503447
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Britannia-Smok'd",
+        "add": "The Britannia, 44 Kipling Street, London",
+        "postcode": "SE1 3RU",
+        "owner": "The Only Pub Co",
+        "status": "open",
+        "lat": 51.501214,
+        "long": -0.087133,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.087133,
+          51.501214
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Brunel",
+        "add": "Adam And Eve Public House, 47 Swan Road, London",
+        "postcode": "SE16 4JN",
+        "owner": "Heineken",
+        "status": "open",
+        "lat": 51.501329,
+        "long": -0.051044,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.051044,
+          51.501329
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Bull & Finch",
+        "add": "126 Gipsy Hill, London",
+        "postcode": "SE19 1PL",
+        "owner": "Bullfinch Brewery",
+        "status": "open",
+        "lat": 51.424499,
+        "long": -0.083415,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.083415,
+          51.424499
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Camberwell Arms",
+        "add": "The Castle, 65 Camberwell Church Street, London",
+        "postcode": "SE5 8TR",
+        "owner": "Mike Davies, Frank Boxer and James Dye",
+        "status": "open",
+        "lat": 51.47406,
+        "long": -0.089604,
+        "city": "Southwark",
+        "notes": "Freehold: Stonegate",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.089604,
+          51.47406
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Cherry Tree",
+        "add": "The Vale, 31-33 Grove Vale, London",
+        "postcode": "SE22 8EQ",
+        "owner": "Young's",
+        "status": "open",
+        "lat": 51.461659,
+        "long": -0.078604,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.078604,
+          51.461659
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The CLF Art Cafe",
+        "add": "133 Copeland Road, London",
+        "postcode": "SE15 3SN",
+        "owner": "Chronic Love Foundation",
+        "status": "open",
+        "lat": 51.469911,
+        "long": -0.064162,
+        "city": "Southwark",
+        "notes": "Freehold: Peckham Business Park Ltd",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.064162,
+          51.469911
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The CLF Art Lounge",
+        "add": "12a Station Way, London",
+        "postcode": "SE15 4RX",
+        "owner": "Chronic Love Foundation",
+        "status": "open",
+        "lat": 51.470025,
+        "long": -0.068899,
+        "city": "Southwark",
+        "notes": "Freehold: Peckham Business Park Ltd",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.068899,
+          51.470025
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Clockhouse",
+        "add": "196A Peckham Rye, London",
+        "postcode": "SE22 9QA",
+        "owner": "Parched",
+        "status": "open",
+        "lat": 51.459709,
+        "long": -0.066609,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.066609,
+          51.459709
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Colby Arms",
+        "add": "Colby Arms, 132 Gipsy Hill, London",
+        "postcode": "SE19 1PW",
+        "owner": "Town Centre Inns",
+        "status": "open",
+        "lat": 51.425013,
+        "long": -0.08348,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.08348,
+          51.425013
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Copper Tap",
+        "add": "Red Cow, 190-192 Peckham High Street, London",
+        "postcode": "SE15 5EG",
+        "owner": "Southwark Council",
+        "status": "open",
+        "lat": 51.473707,
+        "long": -0.065326,
+        "city": "Southwark",
+        "notes": "Freehold: Southwark Council",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.065326,
+          51.473707
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Elephant and Castle Pub",
+        "add": "Elephant And Castle Public Hou, 121 Newington Causeway, London",
+        "postcode": "SE1 6BN",
+        "owner": "Urban Pubs and Bars",
+        "status": "open",
+        "lat": 51.496937,
+        "long": -0.099092,
+        "city": "Southwark",
+        "notes": "Freehold: Proxima GR Properties Ltd",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.099092,
+          51.496937
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Fox on the Hill",
+        "add": "149 Denmark Hill, London",
+        "postcode": "SE5 8EH",
+        "owner": "JD Wetherspoon",
+        "status": "open",
+        "lat": 51.464839,
+        "long": -0.089917,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.089917,
+          51.464839
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The George",
+        "add": "40 Tower Bridge Road, London",
+        "postcode": "SE1 4TR",
+        "owner": "Stonegate",
+        "status": "open",
+        "lat": 51.495458,
+        "long": -0.083249,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.083249,
+          51.495458
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The George Inn",
+        "add": "George Inn, 75-77 Borough High Street, London",
+        "postcode": "SE1 1NH",
+        "owner": "The National Trust",
+        "status": "open",
+        "lat": 51.504254,
+        "long": -0.090503,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.090503,
+          51.504254
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Gladstone",
+        "add": "24-26 King And Queen Street, London",
+        "postcode": "SE17 1DQ",
+        "owner": "Unknown",
+        "status": "open",
+        "lat": 51.489135,
+        "long": -0.093122,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.093122,
+          51.489135
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Gladstone",
+        "add": "64 Lant Street, London",
+        "postcode": "SE1 1QN",
+        "owner": "Sartorio Ltd (Aziz family company)",
+        "status": "open",
+        "lat": 51.500802,
+        "long": -0.094451,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.094451,
+          51.500802
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Golden Anchor",
+        "add": "16 Evelina Road, London",
+        "postcode": "SE15 2DX",
+        "owner": "Acorswood Ltd (Shulom Feldman)",
+        "status": "open",
+        "lat": 51.469161,
+        "long": -0.052013,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.052013,
+          51.469161
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Good Intent Public House",
+        "add": "Good Intent Public House, 24-26 East Street, London",
+        "postcode": "SE17 2DN",
+        "owner": "Wellington Pub Co",
+        "status": "open",
+        "lat": 51.487979,
+        "long": -0.093948,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.093948,
+          51.487979
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Gowlett Arms",
+        "add": "The Gowlett, 62 Gowlett Road, London",
+        "postcode": "SE15 4HY",
+        "owner": "Heineken",
+        "status": "open",
+        "lat": 51.463837,
+        "long": -0.070485,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.070485,
+          51.463837
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Grange",
+        "add": "The Grange, 103 Grange Road, London",
+        "postcode": "SE1 3BW",
+        "owner": "DB Innkeepers Ltd",
+        "status": "open",
+        "lat": 51.494387,
+        "long": -0.076091,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.076091,
+          51.494387
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Great Exhibition",
+        "add": "The Great Exhibition, 193 Crystal Palace Road, London",
+        "postcode": "SE22 9EP",
+        "owner": "McMullen",
+        "status": "open",
+        "lat": 51.454908,
+        "long": -0.071639,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.071639,
+          51.454908
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Gregorian",
+        "add": "The Gregorian, 96 Jamaica Road, London",
+        "postcode": "SE16 4SQ",
+        "owner": "Heineken",
+        "status": "open",
+        "lat": 51.497521,
+        "long": -0.066441,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.066441,
+          51.497521
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Greyhound",
+        "add": "Greyhound, 109 Peckham High Street, London",
+        "postcode": "SE15 5SE",
+        "owner": "The Cause team",
+        "status": "open",
+        "lat": 51.474165,
+        "long": -0.068566,
+        "city": "Southwark",
+        "notes": "Freehold: Individual",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.068566,
+          51.474165
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Herne Tavern",
+        "add": "Herne Hill Tavern, 2 Forest Hill Road, London",
+        "postcode": "SE22 0RR",
+        "owner": "Heineken",
+        "status": "open",
+        "lat": 51.453433,
+        "long": -0.062312,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.062312,
+          51.453433
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Horseshoe Inn",
+        "add": "Horseshoe, 26 Melior Street, London",
+        "postcode": "SE1 3QP",
+        "owner": "Brakspear",
+        "status": "open",
+        "lat": 51.502466,
+        "long": -0.083925,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.083925,
+          51.502466
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Hour Glass",
+        "add": "131 Beaconsfield Road, London",
+        "postcode": "SE17 2BX",
+        "owner": "Stonegate",
+        "status": "open",
+        "lat": 51.486466,
+        "long": -0.084375,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.084375,
+          51.486466
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Ivy House",
+        "add": "The Ivyhouse, 40 Stuart Road, London",
+        "postcode": "SE15 3BE",
+        "owner": "Community run (Ivy House Community Pub Limited)",
+        "status": "open",
+        "lat": 51.4585,
+        "long": -0.052798,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.052798,
+          51.4585
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Joiners Arms",
+        "add": "Joiners Arms, 35 Denmark Hill, London",
+        "postcode": "SE5 8RS",
+        "owner": "Stonegate",
+        "status": "open",
+        "lat": 51.472386,
+        "long": -0.092818,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.092818,
+          51.472386
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Kentish Drovers",
+        "add": "71-79 Peckham High Street, London",
+        "postcode": "SE15 5RS",
+        "owner": "JD Wetherspoon",
+        "status": "open",
+        "lat": 51.473836,
+        "long": -0.069309,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.069309,
+          51.473836
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Kings Arms Public House",
+        "add": "65 Newcomen Street, London",
+        "postcode": "SE1 1YT",
+        "owner": "Bhalla Zucker Ltd",
+        "status": "open",
+        "lat": 51.502747,
+        "long": -0.091272,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.091272,
+          51.502747
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Leather Exchange",
+        "add": "15 Leathermarket Street, London",
+        "postcode": "SE1 3HN",
+        "owner": "Fuller Smith & Turner",
+        "status": "open",
+        "lat": 51.500335,
+        "long": -0.084543,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.084543,
+          51.500335
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Libertine",
+        "add": "125 Great Suffolk Street, London",
+        "postcode": "SE1 1PQ",
+        "owner": "Frankel Property",
+        "status": "open",
+        "lat": 51.500768,
+        "long": -0.097867,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.097867,
+          51.500768
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Lord Nelson",
+        "add": "243 Union Street, London",
+        "postcode": "SE1 0LR",
+        "owner": "Sevan Leisure Holdings Ltd",
+        "status": "open",
+        "lat": 51.503596,
+        "long": -0.102043,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.102043,
+          51.503596
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Lord Nelson",
+        "add": "Lord Nelson, 386 Old Kent Road, London",
+        "postcode": "SE1 5AA",
+        "owner": "Unknown",
+        "status": "open",
+        "lat": 51.486972,
+        "long": -0.074646,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.074646,
+          51.486972
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Lordship",
+        "add": "The Lordship, 211 Lordship Lane, London",
+        "postcode": "SE22 8HA",
+        "owner": "Stonegate",
+        "status": "open",
+        "lat": 51.454618,
+        "long": -0.076948,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.076948,
+          51.454618
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Mad Hatter Hotel",
+        "add": "3-7 Stamford Street, London",
+        "postcode": "SE1 9NY",
+        "owner": "Fuller Smith & Turner",
+        "status": "open",
+        "lat": 51.507007,
+        "long": -0.104985,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.104985,
+          51.507007
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Manor Club",
+        "add": "140 Walworth Road, London",
+        "postcode": "SE17 1JL",
+        "owner": "The Manor Club Ltd",
+        "status": "open",
+        "lat": 51.4921,
+        "long": -0.098392,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.098392,
+          51.4921
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Market Porter",
+        "add": "9 Stoney Street, London",
+        "postcode": "SE1 9AA",
+        "owner": "Market Taverns",
+        "status": "open",
+        "lat": 51.505118,
+        "long": -0.091086,
+        "city": "Southwark",
+        "notes": "Freehold: United St Saviour's Charity",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.091086,
+          51.505118
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Mayflower",
+        "add": "117 Rotherhithe Street, London",
+        "postcode": "SE16 4NF",
+        "owner": "Black Dog Pub Co",
+        "status": "open",
+        "lat": 51.501977,
+        "long": -0.053222,
+        "city": "Southwark",
+        "notes": "Freehold: Greene King",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.053222,
+          51.501977
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Midnight Apothecary",
+        "add": "Brunel Engine House, Railway Avenue, London",
+        "postcode": "SE16 4LF",
+        "owner": "Midnight Apothecary Limited",
+        "status": "open",
+        "lat": 51.501605,
+        "long": -0.052978,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.052978,
+          51.501605
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Miller",
+        "add": "The Old Miller Of Mansfield, 96-101 Snowsfields, London",
+        "postcode": "SE1 3SS",
+        "owner": "Guy's and St Thomas' Foundation",
+        "status": "open",
+        "lat": 51.502067,
+        "long": -0.087573,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.087573,
+          51.502067
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Ministry",
+        "add": "79-81 Borough Road, London",
+        "postcode": "SE1 1DN",
+        "owner": "Ministry of Sound Group",
+        "status": "open",
+        "lat": 51.499025,
+        "long": -0.09793,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.09793,
+          51.499025
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Montpelier",
+        "add": "43 Choumert Road, London",
+        "postcode": "SE15 4AR",
+        "owner": "Parched",
+        "status": "open",
+        "lat": 51.46755,
+        "long": -0.070986,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.070986,
+          51.46755
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Mudlark",
+        "add": "The Mudlark, Montague Close, London",
+        "postcode": "SE1 9DA",
+        "owner": "Mitchells & Butlers",
+        "status": "open",
+        "lat": 51.506175,
+        "long": -0.089212,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.089212,
+          51.506175
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Mug House",
+        "add": "1-3 Tooley Street, London",
+        "postcode": "SE1 2PF",
+        "owner": "Davy's",
+        "status": "open",
+        "lat": 51.506472,
+        "long": -0.08809,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.08809,
+          51.506472
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Nags Head",
+        "add": "231-235 Rye Lane, London",
+        "postcode": "SE15 4TP",
+        "owner": "Stonegate",
+        "status": "open",
+        "lat": 51.467685,
+        "long": -0.066603,
+        "city": "Southwark",
+        "notes": "Craft Union Pub Company",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.066603,
+          51.467685
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Old School Yard",
+        "add": "109 Long Lane, London",
+        "postcode": "SE1 4PH",
+        "owner": "Unknown",
+        "status": "open",
+        "lat": 51.500767,
+        "long": -0.088963,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.088963,
+          51.500767
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Olde Apple Tree",
+        "add": "107 Sumner Road, London",
+        "postcode": "SE15 6JU",
+        "owner": "Individual freeholder",
+        "status": "open",
+        "lat": 51.479657,
+        "long": -0.073874,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.073874,
+          51.479657
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Planet Nollywood",
+        "add": "The Planet Nollywood, 319 Camberwell Road, London",
+        "postcode": "SE5 0HQ",
+        "owner": "Stonegate",
+        "status": "open",
+        "lat": 51.47577,
+        "long": -0.093497,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.093497,
+          51.47577
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Plough",
+        "add": "381 Lordship Lane, London",
+        "postcode": "SE22 8JJ",
+        "owner": "Mitchells & Butlers",
+        "status": "open",
+        "lat": 51.449943,
+        "long": -0.074837,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.074837,
+          51.449943
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Rake",
+        "add": "14 Winchester Walk, London",
+        "postcode": "SE1 9AG",
+        "owner": "Trustees of Borough Market",
+        "status": "open",
+        "lat": 51.506281,
+        "long": -0.091311,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.091311,
+          51.506281
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Raven",
+        "add": "Bridge House, 218 Tower Bridge Road, London",
+        "postcode": "SE1 2UP",
+        "owner": "Bloomsbury Leisure",
+        "status": "open",
+        "lat": 51.503255,
+        "long": -0.076644,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.076644,
+          51.503255
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Ring",
+        "add": "The Ring, 72 Blackfriars Road, London",
+        "postcode": "SE1 8HA",
+        "owner": "Blunt pubs",
+        "status": "open",
+        "lat": 51.503508,
+        "long": -0.104876,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.104876,
+          51.503508
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Roebuck",
+        "add": "50 Great Dover Street, London",
+        "postcode": "SE1 4YG",
+        "owner": "Wellington Pub Co",
+        "status": "open",
+        "lat": 51.498069,
+        "long": -0.090617,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.090617,
+          51.498069
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Rose",
+        "add": "The Rose, 123 Snowsfields, London",
+        "postcode": "SE1 3ST",
+        "owner": "Rose Two Ltd",
+        "status": "open",
+        "lat": 51.502186,
+        "long": -0.085537,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.085537,
+          51.502186
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Rosy Hue",
+        "add": "6 Ash Avenue, London",
+        "postcode": "SE17 1GQ",
+        "owner": "The Livelyhood Group",
+        "status": "open",
+        "lat": 51.493862,
+        "long": -0.097217,
+        "city": "Southwark",
+        "notes": "Freehold: possibly Lendlease",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.097217,
+          51.493862
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Royal British Legion Club (Social Club)",
+        "add": "97 Barry Road, London",
+        "postcode": "SE22 0HR",
+        "owner": "Royal British Legion",
+        "status": "open",
+        "lat": 51.455866,
+        "long": -0.068081,
+        "city": "Southwark",
+        "notes": "Royal British Legion Southwark Legionnaires Club Limited",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.068081,
+          51.455866
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Ship",
+        "add": "Ship, 39-47 St Marychurch Street, London",
+        "postcode": "SE16 4JE",
+        "owner": "Punch Pubs & Co",
+        "status": "open",
+        "lat": 51.500507,
+        "long": -0.054005,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.054005,
+          51.500507
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Ship Aground Public House",
+        "add": "33 Wolseley Street, London",
+        "postcode": "SE1 2BP",
+        "owner": "Stonegate",
+        "status": "open",
+        "lat": 51.500718,
+        "long": -0.071156,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.071156,
+          51.500718
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Sourcing Table",
+        "add": "184 Bellenden Road, London",
+        "postcode": "SE15 4BW",
+        "owner": "Holdview Limited",
+        "status": "open",
+        "lat": 51.466859,
+        "long": -0.073218,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.073218,
+          51.466859
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Southwark Tavern",
+        "add": "22 Southwark Street, London",
+        "postcode": "SE1 1TU",
+        "owner": "Mitchells & Butlers",
+        "status": "open",
+        "lat": 51.504839,
+        "long": -0.09166,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.09166,
+          51.504839
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Tankard",
+        "add": "The Tankard, 178 Walworth Road, London",
+        "postcode": "SE17 1JL",
+        "owner": "Tankard Holdings Ltd",
+        "status": "open",
+        "lat": 51.490901,
+        "long": -0.097773,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.097773,
+          51.490901
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Tiger",
+        "add": "18 Camberwell Green, London",
+        "postcode": "SE5 7AA",
+        "owner": "Heineken",
+        "status": "open",
+        "lat": 51.473799,
+        "long": -0.092336,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.092336,
+          51.473799
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Union Jack Nolia Gallery",
+        "add": "Union Jack, 225 Union Street, London",
+        "postcode": "SE1 0LR",
+        "owner": "Stonegate",
+        "status": "open",
+        "lat": 51.503528,
+        "long": -0.10232,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.10232,
+          51.503528
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Vault 1894",
+        "add": "The Horace Jones Vault, Shad Thames, London",
+        "postcode": "SE1 2UP",
+        "owner": "The Vault 1894 Ltd",
+        "status": "open",
+        "lat": 51.503388,
+        "long": -0.076591,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.076591,
+          51.503388
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Victoria",
+        "add": "Victoria, 68-70 Pages Walk, London",
+        "postcode": "SE1 4HL",
+        "owner": "Stonegate",
+        "status": "open",
+        "lat": 51.494589,
+        "long": -0.080697,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.080697,
+          51.494589
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Victoria Inn",
+        "add": "Victoria Inn, 77 Choumert Road, London",
+        "postcode": "SE15 4AR",
+        "owner": "Greene King",
+        "status": "open",
+        "lat": 51.46755,
+        "long": -0.070986,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.070986,
+          51.46755
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Vinegar Yard",
+        "add": "80-82 St Thomas Street, London",
+        "postcode": "SE1 3QU",
+        "owner": "Vinegar Yard Limited",
+        "status": "open",
+        "lat": 51.502873,
+        "long": -0.084081,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.084081,
+          51.502873
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Wheatsheaf",
+        "add": "6 Stoney Street, London",
+        "postcode": "SE1 9AA",
+        "owner": "United St Saviour's Charity",
+        "status": "open",
+        "lat": 51.505163,
+        "long": -0.091032,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.091032,
+          51.505163
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The White Horse",
+        "add": "20 Peckham Rye, London",
+        "postcode": "SE15 4JR",
+        "owner": "Parched",
+        "status": "open",
+        "lat": 51.465565,
+        "long": -0.066722,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.066722,
+          51.465565
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Windsor",
+        "add": "Breffini Arms, 888 Old Kent Road, London",
+        "postcode": "SE15 1NQ",
+        "owner": "Cityglen Pub Co",
+        "status": "open",
+        "lat": 51.478177,
+        "long": -0.053952,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.053952,
+          51.478177
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Woolpack",
+        "add": "Woolpack, 98 Bermondsey Street, London",
+        "postcode": "SE1 3UB",
+        "owner": "Young's",
+        "status": "open",
+        "lat": 51.500719,
+        "long": -0.082111,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.082111,
+          51.500719
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Yellow House",
+        "add": "126 Lower Road, London",
+        "postcode": "SE16 2UF",
+        "owner": "Stonegate",
+        "status": "open",
+        "lat": 51.49311,
+        "long": -0.047247,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.047247,
+          51.49311
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tower Bridge Arms",
+        "add": "The River Rat And Brasserie, 206-208 Tower Bridge Road, London",
+        "postcode": "SE1 2UP",
+        "owner": "Urban Pubs and Bars",
+        "status": "open",
+        "lat": 51.502845,
+        "long": -0.076878,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.076878,
+          51.502845
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Trinity",
+        "add": "202-206 Borough High Street, London",
+        "postcode": "SE1 1JX",
+        "owner": "Fuller Smith & Turner",
+        "status": "open",
+        "lat": 51.501059,
+        "long": -0.094209,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.094209,
+          51.501059
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Watson's General Telegraph",
+        "add": "Forest Hill Tavern, 108 Forest Hill Road, London",
+        "postcode": "SE22 0RS",
+        "owner": "Laine Pub Company",
+        "status": "open",
+        "lat": 51.451801,
+        "long": -0.059939,
+        "city": "Southwark",
+        "notes": "Freehold: Tavern Property Co",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.059939,
+          51.451801
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Waverley Arms",
+        "add": "Waverley Arms, 202 Ivydale Road, London",
+        "postcode": "SE15 3BU",
+        "owner": "Heineken",
+        "status": "open",
+        "lat": 51.460654,
+        "long": -0.046631,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.046631,
+          51.460654
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Whelan's Free House",
+        "add": "11 Rotherhithe Old Road, London",
+        "postcode": "SE16 2PP",
+        "owner": "Individual freeholder",
+        "status": "open",
+        "lat": 51.493073,
+        "long": -0.047738,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.047738,
+          51.493073
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "White Hart",
+        "add": "22 Great Suffolk Street, London",
+        "postcode": "SE1 0UG",
+        "owner": "Fuller Smith & Turner",
+        "status": "open",
+        "lat": 51.505245,
+        "long": -0.101715,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.101715,
+          51.505245
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Wood House",
+        "add": "Dulwich Wood House, 39 Sydenham Hill, London",
+        "postcode": "SE26 6RS",
+        "owner": "Young's",
+        "status": "open",
+        "lat": 51.432741,
+        "long": -0.072745,
+        "city": "Southwark",
+        "notes": "",
+        "website": "",
+        "history": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.072745,
+          51.432741
+        ]
+      }
+    }
+  ]
+}
